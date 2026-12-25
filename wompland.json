@@ -1,4 +1,23 @@
 {
   "build": "npm run build",
-  "output": "_site"
+  "output": "_site",
+  "settings": "content/_data/site.json",
+  "media": {
+    "folder": "content/uploads",
+    "address": "/uploads/"
+  },
+  "collections": {
+    "posts": {
+      "type": "posts",
+      "folder": "content/posts"
+    },
+    "pages": {
+      "type": "pages",
+      "folder": "content/pages"
+    },
+    "wiki": {
+      "type": "wiki",
+      "folder": "content/wiki"
+    }
+  }
 }
