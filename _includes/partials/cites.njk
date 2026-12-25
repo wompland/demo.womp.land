@@ -1,0 +1,6 @@
+{%- for cite in entry.cites %}
+{{ cite | citeHtml(entry.rsvp, { block: "my-4", line: "text-muted", quote: "mt-2 border-l-2 border-border pl-4 italic text-muted" }) | safe }}
+{%- endfor %}
+{%- for photo in entry.photos %}
+<figure class="my-6"><img class="u-photo" src="{{ photo.url }}" alt="{{ photo.alt }}"></figure>
+{%- endfor %}

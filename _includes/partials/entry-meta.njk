@@ -1,0 +1,32 @@
+<footer class="mt-6 text-[0.9rem] text-muted [&_a]:py-1">
+  <p class="my-2">
+    {%- if entry.date %}
+    <a class="u-url u-uid" href="{{ entry.url }}"><time class="dt-published" datetime="{{ entry.date | date('iso') }}">{{ entry.date | date }}</time></a>
+    {%- else %}
+    <a class="u-url u-uid" href="{{ entry.url }}">Permalink</a>
+    {%- endif %}
+    {%- if entry.updated %}
+    · updated <time class="dt-updated" datetime="{{ entry.updated | date('iso') }}">{{ entry.updated | date }}</time>
+    {%- endif %}
+    {%- if entry.type == "post" %}
+    · by <a class="p-author h-card" href="{{ entry.author.url if (entry.author.url and not entry.author.isPerson) else settings.person.path }}">{{ entry.author.name }}</a>
+    {%- endif %}
+    {%- if entry.kind %}
+    · <span class="kind">{{ entry.kind.label }}</span>
+    {%- endif %}
+  </p>
+  {%- if entry.terms.length %}
+  <p class="my-2">Filed under
+    {%- for term in entry.terms %}
+    <a class="p-category" href="{{ term.url }}" rel="tag">{{ term.label }}</a>{{ "," if not loop.last }}
+    {%- endfor %}
+  </p>
+  {%- endif %}
+  {%- if entry.syndication.length %}
+  <p class="my-2">Also on
+    {%- for copy in entry.syndication %}
+    <a class="u-syndication" href="{{ copy.url }}">{{ copy.label }}</a>{{ "," if not loop.last }}
+    {%- endfor %}
+  </p>
+  {%- endif %}
+</footer>
