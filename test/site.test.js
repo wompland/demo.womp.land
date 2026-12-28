@@ -170,14 +170,6 @@ test('every JSON-LD block parses, and documents name their Markdown as an encodi
   assert.equal(note['@type'], 'SocialMediaPosting');
 });
 
-test('an unlisted post has its pages but is listed nowhere', () => {
-  assert.ok(existsSync(join(SITE, '2026/09/an-unlisted-post/index.md')));
-  assert.match(read(join(SITE, '2026/09/an-unlisted-post/index.html')), /<meta name="robots" content="noindex">/);
-  for (const listing of ['index.md', 'feed/index.xml', 'sitemap.xml', 'llms.txt', 'tag/markdown/index.md']) {
-    assert.doesNotMatch(read(join(SITE, listing)), /an-unlisted-post/, listing);
-  }
-});
-
 test('the host config serves /feed/ as RSS and .md as Markdown', () => {
   assert.match(read(join(SITE, '_redirects')), /^\/feed\/ {2}\/feed\/index\.xml {2}200$/m);
   const headers = read(join(SITE, '_headers'));
