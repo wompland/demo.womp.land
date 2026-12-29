@@ -1,0 +1,23 @@
+{
+  "post": "/2026/09/mdbrowse-a-browser-for-the-web-of-markdown/",
+  "comments": [
+    {
+      "id": "7cd258dac57d4d37",
+      "source": "webmention",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://shll.me/author/a/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Just testing out webmentions!\n\nPublished December 29, 2026",
+        "html": "<p>Just testing out webmentions!</p><p>Published December 29, 2026</p>"
+      },
+      "submitted": "2026-12-29T14:21:50.144Z",
+      "inReplyTo": null,
+      "url": "https://shll.me/2026/12/just-testing-out-webmentions/"
+    }
+  ]
+}
