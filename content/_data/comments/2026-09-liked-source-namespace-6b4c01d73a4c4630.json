@@ -1,0 +1,23 @@
+{
+  "post": "/2026/09/liked-source-namespace/",
+  "comments": [
+    {
+      "id": "3315757c23d8ba12",
+      "source": "webmention",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://shll.me/author/a/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-12-29T14:24:55.084Z",
+      "inReplyTo": null,
+      "url": "https://shll.me/2026/12/liked-liked-the-source-namespace/"
+    }
+  ]
+}
