@@ -15,9 +15,7 @@ Every page on this site has two bodies. Browsers get HTML. A Markdown browser
 such as [mdbrowse](https://md.geekity.com/) gets the [Markdown version](/2026/09/hello-markdown-web/index.md)
 that the HTML head points to.
 
-Links between pages, like the one to the [about page](/about/), point at the
-Markdown version of the page when you read this as Markdown. The
-[feed](/feed/) and [images](/uploads/2026/12/site-icon.svg) stay as they are.
+Links between pages, like the one to the [about page](/about/), point to the Markdown version of the page when you read this as Markdown. The [feed](/feed/) and [images](/uploads/2026/12/site-icon.svg) stay as they are.
 
 ![A hexagon site icon](/uploads/2026/12/site-icon.svg)
 
