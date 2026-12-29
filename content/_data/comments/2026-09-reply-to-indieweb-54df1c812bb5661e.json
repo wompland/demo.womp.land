@@ -1,0 +1,23 @@
+{
+  "post": "/2026/09/reply-to-indieweb/",
+  "comments": [
+    {
+      "id": "953bbcdf7ad55b7b",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://shll.me/author/a/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Bookmarked In reply to Webmention · IndieWeb · Shll.me",
+        "html": "<p>Bookmarked In reply to Webmention · IndieWeb · Shll.me</p>"
+      },
+      "submitted": "2026-12-29T18:49:54.115Z",
+      "inReplyTo": null,
+      "url": "https://shll.me/2026/12/bookmarked-in-reply-to-webmention-indieweb/"
+    }
+  ]
+}
