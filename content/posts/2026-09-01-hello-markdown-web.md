@@ -17,7 +17,7 @@ that the HTML head points to.
 
 Links between pages, like the one to the [about page](/about/), point to the Markdown version of the page when you read this as Markdown. The [feed](/feed/) and [images](/uploads/2026/12/site-icon.svg) stay as they are.
 
-![A hexagon site icon](/uploads/2026/12/site-icon.svg)
+![A hexagon site icon|224](/uploads/2026/12/site-icon.svg)
 
 ```md
 A link in a code block stays put: [about](/about/)
